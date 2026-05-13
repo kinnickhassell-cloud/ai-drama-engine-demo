@@ -1,0 +1,480 @@
+{
+  "status": "needs_review",
+  "publish_score": 84,
+  "mode": "drama",
+  "output_path": "assets\\video\\real_test_drama_60s_v1.mp4",
+  "duration_sec": 48.98,
+  "shots_total": 12,
+  "shots_passed": 12,
+  "shots_failed": 0,
+  "issues": [
+    {
+      "level": "warning",
+      "scope": "shot#2",
+      "message": "Reached max retries after 3 attempts."
+    },
+    {
+      "level": "warning",
+      "scope": "shot#7",
+      "message": "Reached max retries after 3 attempts."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": 1,
+      "dialogue": "今天的发布会，我必须稳住。",
+      "audio_path": "assets\\audio\\shot_001.wav",
+      "video_path": "assets\\video\\882323260393144347.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9924554824829102,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "时尚都市酒店发布会后台",
+      "character_goal": "苏晚准备完成项目发布，努力保持冷静和专业",
+      "conflict": "发布会临近，她察觉现场气氛异常但尚未确认原因",
+      "causal_link": "为后续发布会现场突发质疑和证据反击做铺垫",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 2,
+      "dialogue": "我亲眼看见她深夜拷贝文件，就是她干的。",
+      "audio_path": "assets\\audio\\shot_002.wav",
+      "video_path": "assets\\video\\882324040403808350.mp4",
+      "storyboard_path": "",
+      "similarity": 0.5923912078142166,
+      "attempts": 3,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "发布会舞台中央",
+      "character_goal": "顾承与林薇欲彻底毁掉苏晚的声誉",
+      "conflict": "双重背叛，苏晚被闺蜜落井下石",
+      "causal_link": "极端羞辱促使苏晚下定决心公开证据",
+      "max_retries_reached": true,
+      "issues": [
+        {
+          "level": "warning",
+          "scope": "shot#2",
+          "message": "Reached max retries after 3 attempts."
+        }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "dialogue": "你们以为我没有留后手吗？",
+      "audio_path": "assets\\audio\\shot_003.wav",
+      "video_path": "assets\\video\\882324343169642542.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9929392337799072,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "发布会舞台边缘",
+      "character_goal": "公开证据，夺回话语权",
+      "conflict": "苏晚从被动承受转为主动出击",
+      "causal_link": "证据亮相，直接瓦解诬陷，逼迫顾承显露慌张",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 4,
+      "dialogue": "（录音）项目本来就是苏晚的，我们可以嫁祸给她……",
+      "audio_path": "assets\\audio\\shot_004.wav",
+      "video_path": "assets\\video\\882324654529466373.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9866247177124023,
+      "attempts": 1,
+      "reference_image": "assets/characters/villain.jpg",
+      "role": "villain",
+      "mode": "drama",
+      "location": "发布会舞台",
+      "character_goal": "顾承想阻止证据公开以保全自己",
+      "conflict": "真相揭露，顾承从强势转为失态",
+      "causal_link": "录音引爆全场情绪，为大屏幕展示铺路",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 5,
+      "dialogue": "真正的研发记录在这里，谁是小偷一目了然！",
+      "audio_path": "assets\\audio\\shot_005.wav",
+      "video_path": "assets\\video\\882324964446580744.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9933928847312927,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "发布会舞台中央大屏幕前",
+      "character_goal": "彻底澄清诬陷，让真相公之于众",
+      "conflict": "证据冲垮顾承的谎言，局势陡然逆转",
+      "causal_link": "舆论倒向苏晚，为陆沉介入提供最佳时机",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 6,
+      "dialogue": "不用再猜了，投资方从一开始就只认苏晚。",
+      "audio_path": "assets\\audio\\shot_006.wav",
+      "video_path": "assets\\video\\882325268210659408.mp4",
+      "storyboard_path": "",
+      "similarity": 1.0,
+      "attempts": 1,
+      "reference_image": "assets/characters/hero.jpg",
+      "role": "hero",
+      "mode": "drama",
+      "location": "发布会舞台",
+      "character_goal": "陆沉需公开支持苏晚，奠定项目归属",
+      "conflict": "顾承与林薇最后的筹码被剥夺",
+      "causal_link": "陆沉出场将私人恩怨升级为核心资本决定，加速反派崩溃",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 7,
+      "dialogue": "从今天起，苏晚全权负责该项目，她才是核心。",
+      "audio_path": "assets\\audio\\shot_007.wav",
+      "video_path": "assets\\video\\882326070908330076.mp4",
+      "storyboard_path": "",
+      "similarity": 0.6501571238040924,
+      "attempts": 3,
+      "reference_image": "assets/characters/hero.jpg",
+      "role": "hero",
+      "mode": "drama",
+      "location": "发布会舞台中央",
+      "character_goal": "完成权力交接，宣告苏晚掌控全局",
+      "conflict": "顾承被公开剥夺职权，心理防线崩塌",
+      "causal_link": "反转完成，直接引发顾承的情绪失控",
+      "max_retries_reached": true,
+      "issues": [
+        {
+          "level": "warning",
+          "scope": "shot#7",
+          "message": "Reached max retries after 3 attempts."
+        }
+      ]
+    },
+    {
+      "shot_id": 8,
+      "dialogue": "不！这不可能！你们全都在骗我！",
+      "audio_path": "assets\\audio\\shot_008.wav",
+      "video_path": "assets\\video\\882326364241162277.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9850601553916931,
+      "attempts": 1,
+      "reference_image": "assets/characters/villain.jpg",
+      "role": "villain",
+      "mode": "drama",
+      "location": "发布会舞台一侧",
+      "character_goal": "顾承徒劳地想挽回局面",
+      "conflict": "反派系统崩盘，内部互相埋怨",
+      "causal_link": "为苏晚的离场扫清障碍，同时强化爽感",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 9,
+      "dialogue": "从你们选择背叛开始，结局就已注定。",
+      "audio_path": "assets\\audio\\shot_009.wav",
+      "video_path": "assets\\video\\882326664935006222.mp4",
+      "storyboard_path": "",
+      "similarity": 0.992577314376831,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "发布会舞台到走廊过渡区",
+      "character_goal": "带着尊严和团队离开，开启新篇章",
+      "conflict": "情感上与过去决裂，并展示主角的领导力",
+      "causal_link": "物理离开预示精神逆袭，为最终钩子做铺垫",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 10,
+      "dialogue": "（媒体小声议论）她才是真正的创始人……",
+      "audio_path": "assets\\audio\\shot_010.wav",
+      "video_path": "assets\\video\\882327025724690475.mp4",
+      "storyboard_path": "",
+      "similarity": 1.0,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "现代大楼玻璃走廊",
+      "character_goal": "以胜利者姿态离开，接受外界认可",
+      "conflict": "过去的屈辱完全被抹去，舆论彻底反转",
+      "causal_link": "完成公共空间里的加冕，准备进入更私密的胜利瞬间",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 11,
+      "dialogue": "怎么会这样……全都完了……",
+      "audio_path": "assets\\audio\\shot_011.wav",
+      "video_path": "assets\\video\\882327319707803710.mp4",
+      "storyboard_path": "",
+      "similarity": 0.985765814781189,
+      "attempts": 1,
+      "reference_image": "assets/characters/villain.jpg",
+      "role": "villain",
+      "mode": "drama",
+      "location": "发布会后台角落",
+      "character_goal": "反派已无法挽回任何东西",
+      "conflict": "两人彻底失败，内部关系破裂",
+      "causal_link": "反衬苏晚的逆袭，并留下恶有恶报的爽感终结",
+      "max_retries_reached": false,
+      "issues": []
+    },
+    {
+      "shot_id": 12,
+      "dialogue": "（画外音）下一局，才刚刚开始。",
+      "audio_path": "assets\\audio\\shot_012.wav",
+      "video_path": "assets\\video\\882327635803148379.mp4",
+      "storyboard_path": "",
+      "similarity": 0.9933614730834961,
+      "attempts": 1,
+      "reference_image": "assets/characters/heroine.jpg",
+      "role": "heroine",
+      "mode": "drama",
+      "location": "行驶在都市霓虹中的豪华车内",
+      "character_goal": "暗示新的职场与情感博弈即将展开",
+      "conflict": "内在隐喻：逆袭后还有更大的挑战和同盟关系",
+      "causal_link": "留下下一集悬念，完成从谷底到巅峰的完整弧光",
+      "max_retries_reached": false,
+      "issues": []
+    }
+  ],
+  "market_baseline": {
+    "overall_score": 101,
+    "overall_status": "内部试投",
+    "strictness": "market_acceptance_v4",
+    "dimensions": [
+      {
+        "name": "脚本",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "镜头数：12",
+          "有效台词覆盖率：100%",
+          "导演分镜信息完整镜头占比：100%",
+          "叙事节拍覆盖：cliffhanger, conflict, emotional_turn, opening_hook, reversal"
+        ],
+        "issues": []
+      },
+      {
+        "name": "分镜",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "有效分镜图数量：0/12",
+          "分镜设计字段覆盖率：100%"
+        ],
+        "issues": []
+      },
+      {
+        "name": "角色一致性",
+        "category": "成片验收",
+        "score": 72,
+        "status": "watch",
+        "evidence": [
+          "角色镜头数：12",
+          "平均相似度：0.93",
+          "未校验角色镜头：0",
+          "缺少参考图角色：无"
+        ],
+        "issues": [
+          "镜头 #002 达到最大重试次数。",
+          "镜头 #007 达到最大重试次数。",
+          "有 1 个镜头相似度低于 0.60。"
+        ]
+      },
+      {
+        "name": "音频",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "有效音频镜头：12/12",
+          "平均单镜头音频时长：4.92s"
+        ],
+        "issues": []
+      },
+      {
+        "name": "字幕",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "可用于字幕的台词镜头：12/12",
+          "可承载字幕的视频镜头：12/12",
+          "平均字幕字速：3.50 字/秒",
+          "超长字幕镜头：0",
+          "高字速字幕镜头：0"
+        ],
+        "issues": []
+      },
+      {
+        "name": "节奏",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "总时长：60.00s",
+          "平均单镜头时长：5.00s"
+        ],
+        "issues": []
+      },
+      {
+        "name": "字幕断句",
+        "category": "成片验收",
+        "score": 66,
+        "status": "weak",
+        "evidence": [
+          "超 18 字字幕句数：6",
+          "连续超长句组数：1",
+          "超长且缺标点句数：0"
+        ],
+        "issues": [
+          "有 6 句字幕超过 18 字，断句压力偏高。",
+          "存在 1 组连续超长字幕，连续阅读压力明显。"
+        ]
+      },
+      {
+        "name": "主角聚焦",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "hero 镜头占比：17%",
+          "heroine 镜头占比：75%",
+          "无角色镜头占比：0%",
+          "多角色镜头占比：25%"
+        ],
+        "issues": []
+      },
+      {
+        "name": "开头3秒",
+        "category": "成片验收",
+        "score": 85,
+        "status": "strong",
+        "evidence": [
+          "前 3 秒覆盖镜头 ID：[1]",
+          "是否包含 opening_hook：是",
+          "是否包含角色：是",
+          "命中抓人关键词：无"
+        ],
+        "issues": [
+          "前 3 秒没有明显冲突、情绪或悬念关键词。"
+        ]
+      },
+      {
+        "name": "语言纯度",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "英文场景描述镜头占比：0%",
+          "中英混杂对白镜头：0",
+          "中英混杂字幕镜头：0"
+        ],
+        "issues": []
+      },
+      {
+        "name": "风格一致性",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "mode 混用镜头数：0",
+          "漫剧布局镜头占比：0%",
+          "气泡文本镜头占比：0%",
+          "漫画效果镜头占比：0%"
+        ],
+        "issues": []
+      },
+      {
+        "name": "剧情连贯性",
+        "category": "成片验收",
+        "score": 60,
+        "status": "weak",
+        "evidence": [
+          "疑似断裂镜头对数：6",
+          "缺少人物目标镜头数：0",
+          "缺少冲突推进镜头数：0",
+          "缺少因果连接镜头数：0",
+          "弱推进镜头数：0",
+          "节拍序列：opening_hook, opening_hook, conflict, emotional_turn, reversal, emotional_turn, reversal, conflict, emotional_turn, reversal, conflict, cliffhanger"
+        ],
+        "issues": [
+          "多组相邻镜头缺少角色或场景延续，剧情连贯性不足。"
+        ]
+      },
+      {
+        "name": "镜头可理解性",
+        "category": "成片验收",
+        "score": 100,
+        "status": "strong",
+        "evidence": [
+          "可理解性不足镜头数：0",
+          "可理解性不足镜头占比：0%",
+          "泛化视觉堆词镜头数：0",
+          "缺少人物目标镜头数：0",
+          "缺少冲突/情绪镜头数：0",
+          "无法明确谁在做什么镜头数：0"
+        ],
+        "issues": []
+      },
+      {
+        "name": "发布包",
+        "category": "发布准备",
+        "score": 80,
+        "status": "watch",
+        "evidence": [
+          "基础报告文件：3/3",
+          "发布元数据：未生成",
+          "平台包：未生成"
+        ],
+        "issues": [
+          "缺少 publish_metadata.json，发布准备尚未完成。",
+          "缺少平台发布包清单，尚未完成平台提审整理。"
+        ]
+      }
+    ],
+    "summary": {
+      "verdict": "内部试投",
+      "can_publish": false,
+      "strong_count": 10,
+      "watch_count": 1,
+      "weak_count": 2,
+      "watch_dimensions": [
+        "角色一致性"
+      ],
+      "weak_dimensions": [
+        "字幕断句",
+        "剧情连贯性"
+      ],
+      "top_risks": [
+        "角色一致性：镜头 #002 达到最大重试次数。",
+        "字幕断句：有 6 句字幕超过 18 字，断句压力偏高。",
+        "剧情连贯性：多组相邻镜头缺少角色或场景延续，剧情连贯性不足。",
+        "字幕断句：存在 1 组连续超长字幕，连续阅读压力明显。",
+        "角色一致性：镜头 #007 达到最大重试次数。"
+      ],
+      "required_actions": [
+        "角色一致性：镜头 #002 达到最大重试次数。",
+        "字幕断句：有 6 句字幕超过 18 字，断句压力偏高。",
+        "剧情连贯性：多组相邻镜头缺少角色或场景延续，剧情连贯性不足。",
+        "字幕断句：存在 1 组连续超长字幕，连续阅读压力明显。",
+        "角色一致性：镜头 #007 达到最大重试次数。",
+        "角色一致性：有 1 个镜头相似度低于 0.60。"
+      ]
+    }
+  }
+}

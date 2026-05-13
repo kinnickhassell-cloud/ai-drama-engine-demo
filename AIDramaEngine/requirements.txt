@@ -1,0 +1,10 @@
+torch
+torchaudio
+requests
+moviepy
+face_recognition
+python-dotenv
+numpy
+opencv-python
+customtkinter
+PyJWT
